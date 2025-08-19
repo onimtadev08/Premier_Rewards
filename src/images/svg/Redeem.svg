@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 114.24 114.48">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-2 {
+        fill: #665b5e;
+        fill-rule: evenodd;
+      }
+    </style>
+    <filter id="drop-shadow-1" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="3"/>
+      <feFlood flood-color="#231f20" flood-opacity=".75"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="how_to_redeem" data-name="how to redeem">
+      <circle class="cls-1" cx="57.14" cy="57.33" r="48.1"/>
+      <path class="cls-2" d="m57.15,59.18c-10.09,0-18.23-8.18-18.23-18.24s8.14-18.24,18.23-18.24,18.2,8.18,18.2,18.24-8.14,18.24-18.2,18.24h0Zm17.4,13.06c-2.24,7.49-9.2,12.93-17.4,12.93s-15.16-5.44-17.44-12.93c4.09,5.11,10.38,8.38,17.44,8.38s13.32-3.27,17.4-8.38h0Zm0-8.67c-2.24,7.49-9.2,12.93-17.4,12.93s-15.16-5.44-17.44-12.93c4.09,5.11,10.38,8.38,17.44,8.38s13.32-3.27,17.4-8.38h0Zm0-8.67c-2.24,7.49-9.2,12.93-17.4,12.93s-15.16-5.44-17.44-12.93c4.09,5.11,10.38,8.38,17.44,8.38s13.32-3.27,17.4-8.38h0Zm-15.36-27.24v1.62c3.53.3,6.3,3.3,6.3,6.86h-4.12c0-1.32-.92-2.44-2.18-2.7v5.47c8.41.76,8.18,12.99,0,13.72v1.62h-4.12v-1.62c-3.53-.3-6.26-3.3-6.26-6.86h4.12c0,1.32.89,2.44,2.14,2.7v-5.47c-8.41-.76-8.14-13.03,0-13.72v-1.62h4.12Zm0,15.4v5.41c2.8-.63,2.93-4.75,0-5.41h0Zm-4.12-4.25v-5.38c-2.8.63-2.9,4.72,0,5.38h0Z"/>
+    </g>
+  </g>
+</svg>

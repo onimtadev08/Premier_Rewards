@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Arizona.ttf",
+      "sha1": "1c9aed41e9aea3c412c019eded9aff8656226d34"
+    },
+    {
+      "path": "assets/fonts/Marcellus-Regular.ttf",
+      "sha1": "a83ca5e1e8dbf8316177ff5f2f360ea3e1708981"
+    },
+    {
+      "path": "assets/fonts/NotoSerifGrantha-Regular.ttf",
+      "sha1": "dfbdeedf8a0d2154c90d6b671da0ec8e67f354c3"
+    },
+    {
+      "path": "assets/fonts/abc-arizona-flare-variable.ttf",
+      "sha1": "1c9aed41e9aea3c412c019eded9aff8656226d34"
+    },
+    {
+      "path": "assets/fonts/mainFont.ttf",
+      "sha1": "1c9aed41e9aea3c412c019eded9aff8656226d34"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108.06 108.06">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        font-family: ArialRoundedMTBold, 'Arial Rounded MT Bold';
+        font-size: 67.25px;
+      }
+
+      .cls-2 {
+        fill: #231f20;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="close">
+      <circle class="cls-2" cx="54.03" cy="54.03" r="54.03"/>
+      <text class="cls-1" transform="translate(30.65 78.79) scale(1.15 1)"><tspan x="0" y="0">X</tspan></text>
+    </g>
+  </g>
+</svg>

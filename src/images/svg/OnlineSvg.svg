@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 114.48 114.48">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #665b5e;
+      }
+
+      .cls-2 {
+        filter: url(#drop-shadow-1);
+      }
+    </style>
+    <filter id="drop-shadow-1" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="3"/>
+      <feFlood flood-color="#231f20" flood-opacity=".75"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="online">
+      <circle class="cls-2" cx="57.31" cy="57.28" r="48.1"/>
+      <g>
+        <g>
+          <g>
+            <rect class="cls-1" x="31.58" y="36.64" width="50.93" height="34.05"/>
+            <path class="cls-3" d="m83.67,71.85H30.42v-36.37h53.25v36.37Zm-50.93-2.32h48.6v-31.73h-48.6v31.73Z"/>
+          </g>
+          <rect class="cls-3" x="27.28" y="70.69" width="59.54" height="5.3"/>
+        </g>
+        <g>
+          <g>
+            <path class="cls-1" d="m75.77,29.56c-7.36,0-13.33,4.37-13.33,9.76,0,2.12.93,4.09,2.5,5.69l-1.66,5.06,5.99-2.22c1.92.79,4.14,1.24,6.5,1.24,7.36,0,13.33-4.37,13.33-9.76s-5.97-9.76-13.33-9.76Z"/>
+            <path class="cls-3" d="m62.39,50.99l1.92-5.84c-1.59-1.72-2.42-3.73-2.42-5.83,0-5.69,6.23-10.32,13.89-10.32s13.89,4.63,13.89,10.32-6.23,10.32-13.89,10.32c-2.27,0-4.51-.41-6.5-1.2l-6.87,2.55Zm13.38-20.88c-7.04,0-12.77,4.13-12.77,9.2,0,1.91.81,3.74,2.34,5.3l.24.24-1.4,4.28,5.11-1.9.2.08c1.91.78,4.08,1.2,6.29,1.2,7.04,0,12.77-4.13,12.77-9.2s-5.73-9.2-12.77-9.2Z"/>
+          </g>
+          <g>
+            <path class="cls-3" d="m71.52,39.71c0,.66-.54,1.2-1.2,1.2s-1.2-.54-1.2-1.2.54-1.2,1.2-1.2,1.2.54,1.2,1.2Z"/>
+            <circle class="cls-3" cx="75.77" cy="39.71" r="1.2"/>
+            <path class="cls-3" d="m82.43,39.71c0,.66-.54,1.2-1.2,1.2s-1.2-.54-1.2-1.2.54-1.2,1.2-1.2,1.2.54,1.2,1.2Z"/>
+          </g>
+        </g>
+      </g>
+      <g>
+        <ellipse class="cls-3" cx="45.81" cy="47.3" rx="6.92" ry="7.55"/>
+        <path class="cls-3" d="m57.31,64.6c0,2.22-3.41,2.99-11.5,2.99s-11.5-.77-11.5-2.99c0-4.87,2.56-8.32,7.52-9.9,1.13.69,2.47,1.09,3.98,1.09s2.85-.39,3.98-1.09c4.96,1.58,7.52,5.03,7.52,9.9Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
